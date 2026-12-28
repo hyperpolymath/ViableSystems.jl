@@ -1,7 +1,7 @@
 # SPDX-License-Identifier: MPL-2.0
 module VSM
 
-export System1, System2, System3, System4, System5, ViableOrganization
+export System1, ViableOrganization
 export algedonic_alert, check_variety
 
 """

@@ -4,6 +4,10 @@ using ViableSystems
 
 @testset "ViableSystems.jl" begin
 
+    @testset "every exported name is defined" begin
+        @test all(n -> isdefined(ViableSystems, n), names(ViableSystems))
+    end
+
     # ─────────────────────────────────
     # VSM: Viable System Model
     # ─────────────────────────────────

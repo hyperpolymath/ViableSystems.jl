@@ -67,7 +67,7 @@ documents this honestly.
 
 Module load sequence in `src/ViableSystems.jl`:
 
-. Includes `VSM.jl` — exports `System1`, `System2`–`System5`, `ViableOrganization`,
+. Includes `VSM.jl` — exports `System1`, `ViableOrganization`,
   `algedonic_alert`, `check_variety`.
 . Includes `SSM.jl` — exports `CATWOE`, `RootDefinition`, `analyze_problem`.
 . Includes `optimization.jl` — exports `simulated_annealing_optimize`,
@@ -118,8 +118,8 @@ of organisational topology and JSON serialisation of system models.
 | Top-level module: four submodule includes, re-exports of all public symbols.
 
 | `src/VSM.jl`
-| `VSM` submodule: `System1`–`System5` structs; `ViableOrganization` mutable struct
-  with five system fields and recursion level; `algedonic_alert`; `check_variety`
+| `VSM` submodule: `System1` struct; `ViableOrganization` mutable struct
+  with a field for each of the five systems and recursion level; `algedonic_alert`; `check_variety`
   with variety-gap calculation and advice generation.
 
 | `src/SSM.jl`
