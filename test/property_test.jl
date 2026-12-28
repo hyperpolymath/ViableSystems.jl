@@ -11,7 +11,7 @@ using ViableSystems
         for _ in 1:50
             sc = rand(0:500)
             ec = rand(0:500)
-            vr = check_variety(sc, ec)
+            vr = check_variety(ec, sc)
             @test vr.gap == abs(sc - ec)
         end
     end
@@ -20,7 +20,7 @@ using ViableSystems
         for _ in 1:50
             sc = rand(0:500)
             ec = rand(0:500)
-            vr = check_variety(sc, ec)
+            vr = check_variety(ec, sc)
             @test vr.balanced == (sc >= ec)
         end
     end
