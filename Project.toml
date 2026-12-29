@@ -1,6 +1,7 @@
 # SPDX-License-Identifier: MPL-2.0
 name = "ViableSystems"
-uuid = "a6c07668-559f-42e4-88f9-b00ef4c02498"
+# UUIDv8 (ADR-008 profile C): domain julia-package-identity, name github.com/hyperpolymath/ViableSystems.jl
+uuid = "326a1315-55ce-8d6b-8503-750a4f6c26cc"
 authors = ["Jonathan D.A. Jewell <j.d.a.jewell@open.ac.uk>"]
 version = "0.1.1"
 license = "MPL-2.0"
